@@ -24,3 +24,4 @@ size:12px)
 , input -areafdisplay: flex;gap:8px;margin- top:12px]
 inputtflex:1;background: #000;border:1px solid #off;color: #0ff;padding:10px)
 buttonfbackground: #0ff;color:#000;border:none;padding: 10px 16px;font-weight:bold]
+}
